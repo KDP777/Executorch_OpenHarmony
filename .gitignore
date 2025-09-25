@@ -1,0 +1,15 @@
+# 编译目录
+build/
+build_ohos/
+build_Linux/
+build*/
+
+#文档图像努力
+docImg/
+
+
+# 日志文件
+*.log
+
+# executorch 目录
+executorch/
